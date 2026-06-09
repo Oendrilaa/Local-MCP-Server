@@ -74,7 +74,7 @@ def edit_expense(date, amount, category, subcategoy="", note=""):
 
 @mcp.tool()
 def summarize(start_date, end_date, category=None):
-    '''Summarize expenses by category within an inclusive date range.'''
+    '''Summarize expenses by category within an inclusive date ranges.'''
     with sqlite3.connect(DB_PATH) as c:
         query = (
             """
